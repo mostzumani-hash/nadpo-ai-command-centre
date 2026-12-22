@@ -111,5 +111,6 @@ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installProm
 async function installApp(){if(!installPrompt){alert('If Chrome supports installation, open its three-dot menu and choose Install app or Add to Home screen.');return}installPrompt.prompt();await installPrompt.userChoice;installPrompt=null}
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(e=>console.log('Service worker:',e)));
 </script>
+<script src="./business-suite.js"></script>
 </body>
 </html>
