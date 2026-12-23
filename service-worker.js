@@ -1,5 +1,5 @@
-const CACHE = "nadpo-ai-cc-v2-1";
-const APP_SHELL = ["./", "./index.html", "./manifest.json", "./icon.svg", "./business-suite.js", "./nadpo-bot.js", "./auth.js", "./background-scenes.js"];
+const CACHE = "nadpo-ai-cc-v2-2";
+const APP_SHELL = ["./", "./index.html", "./manifest.json", "./icon.svg", "./business-suite.js", "./nadpo-bot.js", "./auth.js", "./background-scenes.js", "./earth-explorer.js"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
 });
