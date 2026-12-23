@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#071426">
 <meta name="description" content="NADPO ENTERPRISES LIMITED business command centre">
 <link rel="manifest" href="./manifest.json">
-<title>NADPO AI Command Centre V1.4</title>
+<title>NADPO AI Command Centre V1.6</title>
 <style>
 :root{--bg:#071426;--panel:#10213a;--panel2:#0b1a2d;--gold:#d9b45c;--white:#f7f8fb;--muted:#aebdd0;--line:#29415d;--green:#5dd6a2;--red:#ff7b7b}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#18375b,var(--bg) 58%);color:var(--white);font:15px system-ui,Arial,sans-serif;min-height:100vh}
@@ -32,7 +32,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:24px}
 </style>
 </head>
 <body>
-<header><div class="top"><div><div class="brand">NADPO AI COMMAND CENTRE</div><div class="sub">NADPO ENTERPRISES LIMITED · BUILT TO LAST, DESIGNED TO EXCEL</div></div><span class="tag">V1.4</span></div><div id="net">Checking connection…</div></header>
+<header><div class="top"><div><div class="brand">NADPO AI COMMAND CENTRE</div><div class="sub">NADPO ENTERPRISES LIMITED · BUILT TO LAST, DESIGNED TO EXCEL</div></div><span class="tag">V1.6</span></div><div id="net">Checking connection…</div></header>
 <nav id="nav">
 <button class="active" data-view="home">Dashboard</button><button data-view="reason">Reasoning</button><button data-view="missions">Missions</button><button data-view="quantum">Quantum Lab</button><button data-view="improve">Improve</button><button data-view="tasks">Tasks</button><button data-view="business">Business</button><button data-view="research">Live research</button><button data-view="backup">Backup</button>
 </nav>
@@ -70,7 +70,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:24px}
 </section>
 <section class="view" id="backup"><h1>Backup and restore</h1><p>Export a JSON backup regularly. Browser storage is local to this website and device. Moving from a local HTML file to this hosted app does not automatically transfer old records.</p><button class="btn primary" onclick="exportData()">Download backup</button><label>Restore a NADPO backup JSON<input type="file" id="restoreFile" accept=".json,application/json"></label><button class="btn" onclick="importData()">Import backup</button><div class="notice">Keep a copy of your backup somewhere safe. Importing replaces records currently saved in this app.</div></section>
 </main>
-<footer>NADPO ENTERPRISES LIMITED · V1.4 · Local-first business tool</footer>
+<footer>NADPO ENTERPRISES LIMITED · V1.6 · Local-first business tool</footer>
 <script>
 const KEY='nadpo_ai_cc_v14';
 const fresh=()=>({tasks:[],missions:[],improvements:[],opportunities:[],leads:[],agiNote:''});
