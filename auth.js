@@ -18,7 +18,7 @@ const style=document.createElement('style');style.textContent=`
 #nadpoAuth .pat button{height:55px;border-radius:50%;font-size:17px;padding:0}
 #nadpoAuth .hint{min-height:18px;color:#70d4e5;font-size:11px}
 `;document.head.appendChild(style);
-const overlay=document.createElement('div');overlay.id='nadpoAuth';document.body.appendChild(overlay);
+const overlay=document.createElement('div');overlay.id='nadpoAuth';overlay.style.visibility='visible';document.body.appendChild(overlay);
 function shell(content){overlay.innerHTML='<div class="authbox"><div style="font-size:10px;letter-spacing:2px;color:#55c9dc;font-weight:800">NADPO ENTERPRISES LIMITED</div><h1>NADPO SECURE ACCESS</h1><p>AI COMMAND CENTRE · BUILT TO LAST, DESIGNED TO EXCEL</p>'+content+'<p style="font-size:10px;margin-top:15px">Local device lock. Keep your phone screen lock secure and export backups regularly.</p></div>'}
 function unlock(){unlocked=true;overlay.remove();document.body.style.visibility='visible'}
 document.body.style.visibility='hidden';
