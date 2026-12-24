@@ -17,7 +17,13 @@ const style=document.createElement('style');style.textContent=`
 #nadpoAuth .pat{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:220px;margin:14px auto}
 #nadpoAuth .pat button{height:55px;border-radius:50%;font-size:17px;padding:0}
 #nadpoAuth .hint{min-height:18px;color:#70d4e5;font-size:11px}
-`;document.head.appendChild(style);
+`;
+style.textContent += `
+#nadpoWelcome{position:relative;isolation:isolate;overflow:hidden;min-height:150px;display:flex;align-items:flex-end;justify-content:center;padding:22px 18px!important;text-align:left!important;background:linear-gradient(90deg,rgba(3,13,26,.88),rgba(3,13,26,.2)),linear-gradient(0deg,rgba(3,13,26,.68),transparent 80%),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=85') center 54%/cover!important;color:#fff!important;border:1px solid #d9b45c!important;border-radius:16px!important;min-height:170px;text-shadow:0 2px 8px #000;box-shadow:0 12px 32px #0006!important}
+#nadpoWelcome:before{content:'DUBAI WATERFRONT · NADPO DIRECTOR';position:absolute;top:14px;left:16px;color:#f2d58b;font-size:9px;letter-spacing:1.8px;font-weight:900;text-shadow:0 2px 6px #000}
+@media(prefers-reduced-motion:reduce){#nadpoWelcome{background-position:center!important}}
+`;
+document.head.appendChild(style);
 const overlay=document.createElement('div');overlay.id='nadpoAuth';overlay.style.visibility='visible';document.body.appendChild(overlay);
 function shell(content){overlay.innerHTML='<div class="authbox"><div style="font-size:10px;letter-spacing:2px;color:#55c9dc;font-weight:800">NADPO ENTERPRISES LIMITED</div><h1>NADPO SECURE ACCESS</h1><p>AI COMMAND CENTRE · BUILT TO LAST, DESIGNED TO EXCEL</p>'+content+'<p style="font-size:10px;margin-top:15px">Local device lock. Keep your phone screen lock secure and export backups regularly.</p></div>'}
 function unlock(){unlocked=true;overlay.remove();document.body.style.visibility='visible';
