@@ -23,12 +23,17 @@ style.textContent += `
 #nadpoWelcome:before{content:'DUBAI WATERFRONT · NADPO DIRECTOR';position:absolute;top:14px;left:16px;color:#f2d58b;font-size:9px;letter-spacing:1.8px;font-weight:900;text-shadow:0 2px 6px #000}
 @media(prefers-reduced-motion:reduce){#nadpoWelcome{background-position:center!important}}
 `;
+style.textContent += `
+#nadpoWelcome{background:transparent!important;border:0!important;box-shadow:none!important;min-height:0!important;padding:0!important;display:block!important}
+#nadpoWelcome:before{content:none!important}
+#nadpoWelcome .welcomeText{display:block;padding:28px 18px;border-radius:16px;border:1px solid #d9b45c;background:linear-gradient(90deg,rgba(3,13,26,.86),rgba(3,13,26,.28)),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=85') center 54%/cover;color:white;text-shadow:0 2px 8px #000;box-shadow:0 8px 24px #0005}
+`;
 document.head.appendChild(style);
 const overlay=document.createElement('div');overlay.id='nadpoAuth';overlay.style.visibility='visible';document.body.appendChild(overlay);
 function shell(content){overlay.innerHTML='<div class="authbox"><div style="font-size:10px;letter-spacing:2px;color:#55c9dc;font-weight:800">NADPO ENTERPRISES LIMITED</div><h1>NADPO SECURE ACCESS</h1><p>AI COMMAND CENTRE · BUILT TO LAST, DESIGNED TO EXCEL</p>'+content+'<p style="font-size:10px;margin-top:15px">Local device lock. Keep your phone screen lock secure and export backups regularly.</p></div>'}
 function unlock(){unlocked=true;overlay.remove();document.body.style.visibility='visible';
 const main=document.querySelector('main');
-if(main){let welcome=document.getElementById('nadpoWelcome');if(!welcome){welcome=document.createElement('div');welcome.id='nadpoWelcome';welcome.style.cssText='margin:12px 0 18px;padding:16px 18px;border:1px solid #d9b45c;border-radius:14px;background:linear-gradient(120deg,#142b47,#0b1a2d);color:#f7f8fb;font-size:18px;font-weight:800;letter-spacing:.2px;text-align:center;box-shadow:0 8px 24px #0004';main.insertBefore(welcome,main.firstChild)}welcome.textContent='hello Nadpo Director Mr Most';welcome.setAttribute('role','status');}
+if(main){let welcome=document.getElementById('nadpoWelcome');if(!welcome){welcome=document.createElement('div');welcome.id='nadpoWelcome';welcome.style.cssText='margin:12px 0 18px;padding:16px 18px;border:1px solid #d9b45c;border-radius:14px;background:linear-gradient(120deg,#142b47,#0b1a2d);color:#f7f8fb;font-size:18px;font-weight:800;letter-spacing:.2px;text-align:center;box-shadow:0 8px 24px #0004';main.insertBefore(welcome,main.firstChild)}welcome.innerHTML='<span class="welcomeText">Hello NADPO Director Mr Most</span>';welcome.setAttribute('role','status');}
 }
 document.body.style.visibility='hidden';
 function drawSetup(){shell('<p>Create your app password. You can also set a 3×3 pattern and register this phone’s biometric/passkey if supported.</p><label>Password</label><input id="authPass" type="password" autocomplete="new-password" placeholder="Create password (8+ characters)"><label>Confirm password</label><input id="authConfirm" type="password" autocomplete="new-password" placeholder="Repeat password"><button class="primary" id="saveAuth">Create secure access</button><div class="hint" id="authHint"></div>')}
